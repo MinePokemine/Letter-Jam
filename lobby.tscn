@@ -1,0 +1,10 @@
+[gd_scene format=3 uid="uid://5xvpkur4jbsq"]
+
+[ext_resource type="Script" uid="uid://ghghvbuuir8b" path="res://scripts/lobby/lobby_manager.gd" id="1_o1atq"]
+
+[node name="Lobby" type="Node2D" unique_id=1861825144]
+
+[node name="LobbyManager" type="Node" parent="." unique_id=816187741]
+script = ExtResource("1_o1atq")
+
+[node name="HTTPRequest" type="HTTPRequest" parent="." unique_id=1301210348]

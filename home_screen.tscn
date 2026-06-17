@@ -1,0 +1,37 @@
+[gd_scene format=3 uid="uid://cyigr1rm3acgy"]
+
+[ext_resource type="Texture2D" uid="uid://bgetos2574nf6" path="res://sprites/letterJamText-removebg-preview.png" id="1_tjifo"]
+[ext_resource type="Texture2D" uid="uid://u2uda3ehx2vi" path="res://sprites/strawberry-removebg-preview.png" id="2_bie51"]
+[ext_resource type="Script" uid="uid://y5nn3d0j30yn" path="res://scripts/homescreen/join_server.gd" id="3_ih2x6"]
+[ext_resource type="PackedScene" uid="uid://enypnbjik45n" path="res://scenes/persistent_data.tscn" id="4_bie51"]
+
+[node name="HomeScreen" type="Node2D" unique_id=311395045]
+
+[node name="LetterJamTextRemovebgPreview" type="Sprite2D" parent="." unique_id=337506746]
+position = Vector2(284, 226)
+texture = ExtResource("1_tjifo")
+
+[node name="StrawberryRemovebgPreview" type="Sprite2D" parent="." unique_id=1574388019]
+position = Vector2(276, 505.00003)
+rotation = -0.88189995
+scale = Vector2(0.9839901, 0.9839902)
+texture = ExtResource("2_bie51")
+
+[node name="InputManager" type="Node" parent="." unique_id=196481214]
+
+[node name="Button" type="Button" parent="InputManager" unique_id=1882559189 node_paths=PackedStringArray("serverID")]
+offset_left = 693.0
+offset_top = 374.0
+offset_right = 1005.0
+offset_bottom = 452.0
+action_mode = 0
+text = "Join Server"
+script = ExtResource("3_ih2x6")
+persistentDataPrefab = ExtResource("4_bie51")
+serverID = NodePath("../ServerID")
+
+[node name="ServerID" type="LineEdit" parent="InputManager" unique_id=143217732]
+offset_left = 705.0
+offset_top = 173.0
+offset_right = 994.0
+offset_bottom = 239.0
